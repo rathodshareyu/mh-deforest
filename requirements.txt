@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+streamlit
+streamlit-oauth
+
+scikit-learn
+opencv-python
+opencv-python-headless
+tensorflow
